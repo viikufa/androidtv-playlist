@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04 05:41 UTC",
- "total_unique": 674,
- "alive": 369,
+ "generated": "2026-12-05 13:58 UTC",
+ "total_unique": 673,
+ "alive": 368,
  "dead": 305,
- "published": 369,
+ "published": 368,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -13,7 +13,7 @@
   {
    "source": "iptv-org-ru",
    "status": "ok",
-   "entries": 523
+   "entries": 522
   },
   {
    "source": "iptv-org-ru-extra",
@@ -23,7 +23,7 @@
  ],
  "epg": {
   "url": "https://www.teleguide.info/download/new3/xmltv.xml.gz",
-  "matched": 38
+  "matched": 39
  },
  "dead_channels": [
   {
@@ -33,11 +33,6 @@
   },
   {
    "name": "2x2 (576p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "6 TV Gorlovka (720p) [Geo-blocked]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -123,11 +118,6 @@
   },
   {
    "name": "Boks TV (720p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "Bollywood HD (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -492,6 +482,11 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
+   "name": "Kongress TV (1080p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
    "name": "Kto est kto (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -563,6 +558,11 @@
   },
   {
    "name": "Mezzo Live (1080p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "Millet (720p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
