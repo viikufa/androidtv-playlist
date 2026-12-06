@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05 13:58 UTC",
+ "generated": "2026-12-06 14:07 UTC",
  "total_unique": 673,
- "alive": 368,
- "dead": 305,
- "published": 368,
+ "alive": 365,
+ "dead": 308,
+ "published": 365,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -517,6 +517,11 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
+   "name": "Legendarnyy 24",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
    "name": "LenTV24",
    "source": "iptv-org-ru",
    "reason": "не похож на поток; не похож на поток"
@@ -558,11 +563,6 @@
   },
   {
    "name": "Mezzo Live (1080p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "Millet (720p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -977,6 +977,11 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
+   "name": "TNV-Tatarstan (720p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
    "name": "Tochka otryva (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -1012,17 +1017,12 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
+   "name": "TV 21 (576p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
    "name": "TV 21 International (576p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "TV-3 Belarus (576p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "TV-3 HD (1080p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   }
