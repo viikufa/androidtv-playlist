@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-06 14:07 UTC",
- "total_unique": 673,
- "alive": 365,
- "dead": 308,
- "published": 365,
+ "generated": "2026-12-07 16:33 UTC",
+ "total_unique": 704,
+ "alive": 398,
+ "dead": 306,
+ "published": 398,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -18,12 +18,12 @@
   {
    "source": "iptv-org-ru-extra",
    "status": "ok",
-   "entries": 151
+   "entries": 182
   }
  ],
  "epg": {
   "url": "https://www.teleguide.info/download/new3/xmltv.xml.gz",
-  "matched": 39
+  "matched": 38
  },
  "dead_channels": [
   {
@@ -33,6 +33,11 @@
   },
   {
    "name": "2x2 (576p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "6 TV Gorlovka (720p) [Geo-blocked]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -203,6 +208,11 @@
   },
   {
    "name": "City Eden KinoSemya [Not 24/7]",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "City Eden TeleNovella [Not 24/7]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -517,11 +527,6 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Legendarnyy 24",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
    "name": "LenTV24",
    "source": "iptv-org-ru",
    "reason": "не похож на поток; не похож на поток"
@@ -733,6 +738,11 @@
   },
   {
    "name": "Okko Prajm Sport (1080p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "Oplot TV (1080p) [Geo-blocked]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -977,11 +987,6 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "TNV-Tatarstan (720p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
    "name": "Tochka otryva (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -1013,11 +1018,6 @@
   },
   {
    "name": "Travel+Adventure HD (1080p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "TV 21 (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
