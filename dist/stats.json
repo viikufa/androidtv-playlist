@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10 20:28 UTC",
- "total_unique": 597,
- "alive": 349,
- "dead": 248,
- "published": 349,
+ "generated": "2026-12-11 21:38 UTC",
+ "total_unique": 599,
+ "alive": 343,
+ "dead": 256,
+ "published": 343,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -13,12 +13,12 @@
   {
    "source": "iptv-org-ru",
    "status": "ok",
-   "entries": 451
+   "entries": 452
   },
   {
    "source": "iptv-org-ru-extra",
    "status": "ok",
-   "entries": 146
+   "entries": 147
   }
  ],
  "epg": {
@@ -388,11 +388,6 @@
   },
   {
    "name": "Komedia (576p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "Kongress TV (1080p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -998,6 +993,11 @@
   },
   {
    "name": "24KZ (576p)",
+   "source": "iptv-org-ru-extra",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "100% NEWS (576p)",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
