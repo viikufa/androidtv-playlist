@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12 20:20 UTC",
- "total_unique": 599,
- "alive": 320,
- "dead": 279,
- "published": 320,
+ "generated": "2026-12-13 19:40 UTC",
+ "total_unique": 597,
+ "alive": 349,
+ "dead": 248,
+ "published": 349,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -18,12 +18,12 @@
   {
    "source": "iptv-org-ru-extra",
    "status": "ok",
-   "entries": 147
+   "entries": 145
   }
  ],
  "epg": {
   "url": "https://www.teleguide.info/download/new3/xmltv.xml.gz",
-  "matched": 32
+  "matched": 33
  },
  "dead_channels": [
   {
@@ -48,16 +48,6 @@
   },
   {
    "name": ".sci-fi (576p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "A1 (576p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "A2 (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -617,11 +607,6 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Pro Business (720p)",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
    "name": "Pro Lyubov (1080p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -633,6 +618,11 @@
   },
   {
    "name": "Radost Moya (576p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "RBK-TV (1080p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -1022,7 +1012,17 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "100% NEWS (576p)",
+   "name": "312 Kino (406p)",
+   "source": "iptv-org-ru-extra",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "312 TV (406p)",
+   "source": "iptv-org-ru-extra",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "+TV (576p) [Geo-blocked]",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   }
