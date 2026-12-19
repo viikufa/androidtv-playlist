@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-18 10:56 UTC",
+ "generated": "2026-12-19 10:26 UTC",
  "total_unique": 601,
- "alive": 332,
- "dead": 269,
- "published": 332,
+ "alive": 331,
+ "dead": 270,
+ "published": 331,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -22,8 +22,8 @@
   }
  ],
  "epg": {
-  "url": null,
-  "matched": null
+  "url": "https://www.teleguide.info/download/new3/xmltv.xml.gz",
+  "matched": 34
  },
  "dead_channels": [
   {
@@ -33,6 +33,11 @@
   },
   {
    "name": "2x2 (576p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "6 TV Gorlovka (720p) [Geo-blocked]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -1018,11 +1023,6 @@
   },
   {
    "name": "Vera 24",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "Verba (720p) [Geo-blocked]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   }
