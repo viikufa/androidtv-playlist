@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-23 11:58 UTC",
+ "generated": "2026-12-24 12:03 UTC",
  "total_unique": 565,
- "alive": 361,
- "dead": 204,
- "published": 361,
+ "alive": 329,
+ "dead": 236,
+ "published": 329,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -22,8 +22,8 @@
   }
  ],
  "epg": {
-  "url": "https://www.teleguide.info/download/new3/xmltv.xml.gz",
-  "matched": 36
+  "url": null,
+  "matched": null
  },
  "dead_channels": [
   {
@@ -173,11 +173,6 @@
   },
   {
    "name": "City Eden KinoSemya [Not 24/7]",
-   "source": "iptv-org-ru",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "City Eden TeleNovella [Not 24/7]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -657,6 +652,11 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
+   "name": "Sportivnyy (1080p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
    "name": "START Air (1080p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -743,6 +743,11 @@
   },
   {
    "name": "TV Centr (576p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "TV PRO",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -877,152 +882,147 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "ARTN TV (1080p) [Not 24/7]",
+   "name": "ANTENNA 70s Movies",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "ATR (720p)",
+   "name": "ANTENNA 80s Movies",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Belarus-4 Vitebsk (1080p)",
+   "name": "ANTENNA 2000s Movies",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Belarus-5 HD (1080p)",
+   "name": "ANTENNA Action Comedy",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Belarus-5 Internet (1080p) [Not 24/7]",
+   "name": "ANTENNA Adventure",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"General\",Belsat TV",
+   "name": "ANTENNA Amoral",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Bilim Ilim (480p) [Not 24/7]",
+   "name": "ANTENNA Anime",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Black Sea TV",
+   "name": "ANTENNA Cartoons",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"General\",Channel 5 International (576i)",
+   "name": "ANTENNA China & Hong Kong",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "ElTR (480p) [Not 24/7]",
+   "name": "ANTENNA Comedy",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]",
+   "name": "ANTENNA Crime",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Gribu visu zinat (576p)",
+   "name": "ANTENNA Detective",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"General\",Inter+ HD",
+   "name": "ANTENNA Disaster Movies",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "KidZone Max SD (1080p) [Geo-blocked]",
+   "name": "ANTENNA Epics & Legends",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Luxe TV (1080p)",
+   "name": "ANTENNA Family",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Movify Kino (576p)",
+   "name": "ANTENNA Fantasy",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Multilandia (576p)",
+   "name": "ANTENNA German Cinema",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Music (480p) [Not 24/7]",
+   "name": "ANTENNA History Movies",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "MuzzOne",
+   "name": "ANTENNA Hollywood Classics",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Next TV (1080p) [Not 24/7]",
+   "name": "ANTENNA Horror",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Novosilky TV (720p)",
+   "name": "ANTENNA Horror Comedy",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Osh Pirim (1080p) [Not 24/7]",
+   "name": "ANTENNA Kids",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Qonaev Media",
+   "name": "ANTENNA Korean Cinema",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "RTN (United States)",
+   "name": "ANTENNA Mafia & Gangsters",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Sport (Kyrgyzstan) (480p) [Not 24/7]",
+   "name": "ANTENNA Martial Arts",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "Svoboda",
+   "name": "ANTENNA Monsters & Zombies",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Entertainment\",TNT International SD (480p)",
+   "name": "ANTENNA New Releases",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "TSV (1080p)",
+   "name": "ANTENNA Noir",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "TV1.KG (1080p)",
-   "source": "iptv-org-ru-extra",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "TV15 (1080p) [Not 24/7]",
+   "name": "ANTENNA War",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   }
