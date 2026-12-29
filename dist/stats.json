@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28 13:50 UTC",
- "total_unique": 557,
- "alive": 353,
+ "generated": "2026-12-29 13:15 UTC",
+ "total_unique": 559,
+ "alive": 355,
  "dead": 204,
- "published": 353,
+ "published": 355,
  "sources": [
   {
    "source": "IPTVru-stable",
@@ -13,7 +13,7 @@
   {
    "source": "iptv-org-ru",
    "status": "ok",
-   "entries": 425
+   "entries": 427
   },
   {
    "source": "iptv-org-ru-extra",
@@ -387,6 +387,11 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
+   "name": "Kongress TV (1080p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
    "name": "Kto est kto (576p)",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -523,6 +528,11 @@
   },
   {
    "name": "O! International (720p)",
+   "source": "iptv-org-ru",
+   "reason": "нет ответа/пусто; нет ответа/пусто"
+  },
+  {
+   "name": "Oplot TV Khartsyzsk (1080p) [Geo-blocked]",
    "source": "iptv-org-ru",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
@@ -897,11 +907,6 @@
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
   {
-   "name": "like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36\" group-title=\"General\",Belsat TV",
-   "source": "iptv-org-ru-extra",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
    "name": "Bilim Ilim (480p) [Not 24/7]",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
@@ -928,11 +933,6 @@
   },
   {
    "name": "Gribu visu zinat (576p)",
-   "source": "iptv-org-ru-extra",
-   "reason": "нет ответа/пусто; нет ответа/пусто"
-  },
-  {
-   "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"General\",Inter+ HD",
    "source": "iptv-org-ru-extra",
    "reason": "нет ответа/пусто; нет ответа/пусто"
   },
